@@ -1,0 +1,18 @@
+{
+  "name": "codex-sse-proxy",
+  "version": "1.0.0",
+  "description": "SSE keepalive proxy for Codex/ChatGPT",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "undici": "^6.19.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
